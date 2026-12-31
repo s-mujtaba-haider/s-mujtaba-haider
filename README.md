@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mujtaba Haider
 
-🌐 [mujtabahaider.com](https://mujtabahaider.com)** · available for freelance & full-time work.
+🌐 [mujtabahaider.com](https://mujtabahaider.com) · available for freelance & full-time work.
 
 I’m a **Data Scientist, AI Engineer, and Full-Stack Problem Solver** passionate about building **intelligent, scalable, and automated solutions**. I thrive at the intersection of **data, AI, and software engineering**, turning complex problems into impactful results.
 
